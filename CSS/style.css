@@ -1,0 +1,107 @@
+*,
+*::after,
+*::before{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    padding: 0;
+    padding-top: 5rem;
+}
+
+.bg-violet{
+    background-color: #7629FC;
+}
+
+.bg-purple-10{
+    background-color: #EDE9FE;
+}
+.w-h-42px{
+    width: 42px;
+    height: 42px;
+}
+.w-h-35px{
+    width: 35px;
+    height: 35px;
+}
+.w-h-25px{
+    width: 25px;
+    height: 25px;
+}
+.text-violet{
+    color: #7F22FE;
+}
+.fs-12{
+    font-size: 12px;
+}
+.border-2px{
+    border: 2px solid #EBEDEF;
+    transform: scale(1.05);
+}
+
+.sabow-violet{
+    box-shadow:0px 0px 5px#7629FC;
+}
+
+.sabow-prymare{
+    box-shadow:0.5px 0.5px 3px blue;
+    transform: scale(1.05);
+}
+.sabow-orang{
+    box-shadow:0.5px 0.5px 3px orange;
+    transform: scale(1.05);
+}
+.sabow-dangar{
+    box-shadow:0.5px 0.5px 3px red;
+    transform: scale(1.05);
+}
+
+.bg-orang{
+    background-color: orange;
+}
+.bg-dang{
+    background-color: #F50B3D;
+}
+.bg-fevori{
+    background-color: #FFF7EC;
+}
+.-mb-8{
+    margin-bottom: -8px;
+}
+.bg-black-10{
+    background-color: rgba(0, 0, 0, 0.050);
+}
+.text-transparent{
+    color: transparent;
+}
+.btn-hover-red:hover{
+color: #F50B3D !important;
+background-color: #f50b3e14;
+}
+.btn-hover-blue:hover{
+color: blue !important;
+background-color: rgba(0, 0, 255, 0.125);
+}
+.btn-hover-orange:hover{
+color: orange !important;
+background-color: rgba(255, 166, 0, 0.134);
+}
+.bg-btn-nav{
+    background-image: linear-gradient(to right,#7D23FD, #5138F6);
+    transition: 0.2s;
+}
+.bg-btn-nav:hover{
+    transform: translateY(-10%);
+    box-shadow:1px 1px 7px #7629FC;
+}
+.w-45{
+    width: 45%;
+}
+
+.btn-hover-form:hover{
+    transition: 0.3s;
+    transform: translateY(-10%);
+background-color: rgba(0, 0, 0, 0.31);
+box-shadow: 1px 1px 8px rgba(0, 0, 0, 0.462);
+
+}
